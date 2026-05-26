@@ -1,0 +1,30 @@
+{
+  "identifier": "EF03A051-FD68-4EC6-BDE9-1AA6DF29DCB5",
+  "nonRenewableSubscriptions": [],
+  "products": [
+    {
+      "displayPrice": "2.99",
+      "familyShareable": false,
+      "internalID": "453A2108-6B81-473A-9773-4014566992A2",
+      "localizations": [
+        {
+          "description": "Unlock all pro features",
+          "displayName": "MelodiqueGen Pro",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "com.melodiquegen.pro",
+      "referenceName": "MelodiqueGen Pro",
+      "type": "NonConsumable"
+    }
+  ],
+  "settings": {
+    "_applicationInternalID": "",
+    "_developerTeamID": ""
+  },
+  "subscriptionGroups": [],
+  "version": {
+    "major": 4,
+    "minor": 0
+  }
+}

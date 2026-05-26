@@ -1,0 +1,1013 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		4CAA0000000000000000001D /* MelodiqueGenApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA00000000000000000017 /* MelodiqueGenApp.swift */; };
+		4CAA0000000000000000001E /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA00000000000000000018 /* ContentView.swift */; };
+		4CAA0000000000000000001F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 4CAA00000000000000000019 /* Assets.xcassets */; };
+		4CAA00000000000000000020 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 4CAA0000000000000000001A /* Preview Assets.xcassets */; };
+		4CAA00000000000000000021 /* MelodiqueGenTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA0000000000000000001B /* MelodiqueGenTests.swift */; };
+		4CAA00000000000000000059 /* AppTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA00000000000000000050 /* AppTheme.swift */; };
+		4CAA0000000000000000005A /* Typography.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA00000000000000000051 /* Typography.swift */; };
+		4CAA0000000000000000005B /* Color+Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA00000000000000000052 /* Color+Theme.swift */; };
+		4CAA0000000000000000005C /* View+Modifiers.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA00000000000000000053 /* View+Modifiers.swift */; };
+		4CAA0000000000000000005D /* GlassCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA00000000000000000054 /* GlassCard.swift */; };
+		4CAA0000000000000000005E /* NeonGlow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA00000000000000000055 /* NeonGlow.swift */; };
+		4CAA0000000000000000005F /* AppError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA00000000000000000056 /* AppError.swift */; };
+		4CAA00000000000000000060 /* HapticService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA00000000000000000057 /* HapticService.swift */; };
+		4CAA00000000000000000061 /* PersistenceProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA00000000000000000058 /* PersistenceProvider.swift */; };
+		4CAA00000000000000000075 /* Note.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA00000000000000000070 /* Note.swift */; };
+		4CAA00000000000000000076 /* Interval.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA00000000000000000071 /* Interval.swift */; };
+		4CAA00000000000000000077 /* ScaleType.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA00000000000000000072 /* ScaleType.swift */; };
+		4CAA00000000000000000078 /* Scale.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA00000000000000000073 /* Scale.swift */; };
+		4CAA00000000000000000079 /* TimeSignature.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA00000000000000000074 /* TimeSignature.swift */; };
+		4CAA00000000000000000083 /* NoteTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA00000000000000000081 /* NoteTests.swift */; };
+		4CAA00000000000000000084 /* ScaleTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA00000000000000000082 /* ScaleTests.swift */; };
+		4CAA00000000000000000093 /* ScaleProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA00000000000000000090 /* ScaleProvider.swift */; };
+		4CAA00000000000000000094 /* NoteMapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA00000000000000000091 /* NoteMapper.swift */; };
+		4CAA00000000000000000095 /* ScaleProviderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA00000000000000000092 /* ScaleProviderTests.swift */; };
+		4CAA000000000000000000A3 /* SequenceEvent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA000000000000000000A0 /* SequenceEvent.swift */; };
+		4CAA000000000000000000A4 /* GeneratorParameters.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA000000000000000000A1 /* GeneratorParameters.swift */; };
+		4CAA000000000000000000A5 /* MelodicPattern.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA000000000000000000A2 /* MelodicPattern.swift */; };
+		4CAA000000000000000000C0 /* GeneratorProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA000000000000000000B0 /* GeneratorProtocol.swift */; };
+		4CAA000000000000000000C1 /* ProbabilityEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA000000000000000000B1 /* ProbabilityEngine.swift */; };
+		4CAA000000000000000000C2 /* RhythmGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA000000000000000000B2 /* RhythmGenerator.swift */; };
+		4CAA000000000000000000C3 /* MelodyGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA000000000000000000B3 /* MelodyGenerator.swift */; };
+		4CAA000000000000000000C4 /* SeedManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA000000000000000000B4 /* SeedManager.swift */; };
+		4CAA000000000000000000E0 /* ProbabilityEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA000000000000000000D0 /* ProbabilityEngineTests.swift */; };
+		4CAA000000000000000000E1 /* MelodyGeneratorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA000000000000000000D1 /* MelodyGeneratorTests.swift */; };
+		4CAA000000000000000000E2 /* RhythmGeneratorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA000000000000000000D2 /* RhythmGeneratorTests.swift */; };
+		4CAA000000000000000000E3 /* SeedManagerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA000000000000000000D3 /* SeedManagerTests.swift */; };
+		4CAA000000000000000000F2 /* Oscillator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA000000000000000000F0 /* Oscillator.swift */; };
+		4CAA000000000000000000F3 /* EnvelopeGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA000000000000000000F1 /* EnvelopeGenerator.swift */; };
+		4CAA000000000000000000G4 /* AudioEngineProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA000000000000000000F4 /* AudioEngineProtocol.swift */; };
+		4CAA000000000000000000G5 /* SequencerProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA000000000000000000F5 /* SequencerProtocol.swift */; };
+		4CAA000000000000000000G6 /* Synthesizer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA000000000000000000F6 /* Synthesizer.swift */; };
+		4CAA000000000000000000G7 /* AudioEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA000000000000000000F7 /* AudioEngine.swift */; };
+		4CAA000000000000000000G8 /* Sequencer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA000000000000000000F8 /* Sequencer.swift */; };
+		4CAA000000000000000000T3 /* OscillatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA000000000000000000T1 /* OscillatorTests.swift */; };
+		4CAA000000000000000000T4 /* EnvelopeGeneratorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA000000000000000000T2 /* EnvelopeGeneratorTests.swift */; };
+		4CAA000000000000000000M1 /* MIDIExporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA000000000000000000M0 /* MIDIExporter.swift */; };
+		4CAA000000000000000000M3 /* MIDIExporterTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA000000000000000000M2 /* MIDIExporterTests.swift */; };
+		4CAA000000000000000000Q0 /* StoreManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA000000000000000000P0 /* StoreManager.swift */; };
+		4CAA000000000000000000Q1 /* PaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA000000000000000000P1 /* PaywallView.swift */; };
+		4CAA000000000000000000Q2 /* PianoRollCanvasView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA000000000000000000P2 /* PianoRollCanvasView.swift */; };
+		4CAA000000000000000000Q3 /* SequencerViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA000000000000000000P3 /* SequencerViewModel.swift */; };
+		4CAA000000000000000000Q4 /* TransportBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA000000000000000000P4 /* TransportBarView.swift */; };
+		4CAA000000000000000000Q5 /* ControlPanelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA000000000000000000P5 /* ControlPanelView.swift */; };
+		4CAA000000000000000000Q6 /* KnobView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA000000000000000000P6 /* KnobView.swift */; };
+		4CAA000000000000000000Q7 /* ParameterSliderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA000000000000000000P7 /* ParameterSliderView.swift */; };
+		4CAA000000000000000000Q8 /* ScaleSelectorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA000000000000000000P8 /* ScaleSelectorView.swift */; };
+		4CAA000000000000000000Q9 /* ParameterFormatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA000000000000000000P9 /* ParameterFormatter.swift */; };
+		4CAA000000000000000000QA /* Preset.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA000000000000000000PA /* Preset.swift */; };
+		4CAA000000000000000000QB /* PresetViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA000000000000000000PB /* PresetViewModel.swift */; };
+		4CAA000000000000000000QC /* SequencerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA000000000000000000PC /* SequencerView.swift */; };
+		4CAA000000000000000000QD /* WaveformView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA000000000000000000PD /* WaveformView.swift */; };
+		4CAA000000000000000000QE /* PresetListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA000000000000000000PE /* PresetListView.swift */; };
+		4CAA000000000000000000QF /* StoreManagerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA000000000000000000PF /* StoreManagerTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		4CAA00000000000000000022 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 4CAA00000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4CAA00000000000000000006;
+			remoteInfo = MelodiqueGen;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		4CAA00000000000000000004 /* MelodiqueGen.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MelodiqueGen.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		4CAA00000000000000000005 /* MelodiqueGenTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MelodiqueGenTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		4CAA00000000000000000017 /* MelodiqueGenApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MelodiqueGenApp.swift; sourceTree = "<group>"; };
+		4CAA00000000000000000018 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		4CAA00000000000000000019 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		4CAA0000000000000000001A /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		4CAA0000000000000000001B /* MelodiqueGenTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MelodiqueGenTests.swift; sourceTree = "<group>"; };
+		4CAA0000000000000000001C /* MelodiqueGen.storekit */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = MelodiqueGen.storekit; sourceTree = "<group>"; };
+		4CAA00000000000000000050 /* AppTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTheme.swift; sourceTree = "<group>"; };
+		4CAA00000000000000000051 /* Typography.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Typography.swift; sourceTree = "<group>"; };
+		4CAA00000000000000000052 /* Color+Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Color+Theme.swift"; sourceTree = "<group>"; };
+		4CAA00000000000000000053 /* View+Modifiers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "View+Modifiers.swift"; sourceTree = "<group>"; };
+		4CAA00000000000000000054 /* GlassCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlassCard.swift; sourceTree = "<group>"; };
+		4CAA00000000000000000055 /* NeonGlow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NeonGlow.swift; sourceTree = "<group>"; };
+		4CAA00000000000000000056 /* AppError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppError.swift; sourceTree = "<group>"; };
+		4CAA00000000000000000057 /* HapticService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HapticService.swift; sourceTree = "<group>"; };
+		4CAA00000000000000000058 /* PersistenceProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistenceProvider.swift; sourceTree = "<group>"; };
+		4CAA00000000000000000070 /* Note.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Note.swift; sourceTree = "<group>"; };
+		4CAA00000000000000000071 /* Interval.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Interval.swift; sourceTree = "<group>"; };
+		4CAA00000000000000000072 /* ScaleType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScaleType.swift; sourceTree = "<group>"; };
+		4CAA00000000000000000073 /* Scale.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Scale.swift; sourceTree = "<group>"; };
+		4CAA00000000000000000074 /* TimeSignature.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimeSignature.swift; sourceTree = "<group>"; };
+		4CAA00000000000000000081 /* NoteTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NoteTests.swift; sourceTree = "<group>"; };
+		4CAA00000000000000000082 /* ScaleTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScaleTests.swift; sourceTree = "<group>"; };
+		4CAA00000000000000000090 /* ScaleProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScaleProvider.swift; sourceTree = "<group>"; };
+		4CAA00000000000000000091 /* NoteMapper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NoteMapper.swift; sourceTree = "<group>"; };
+		4CAA00000000000000000092 /* ScaleProviderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScaleProviderTests.swift; sourceTree = "<group>"; };
+		4CAA000000000000000000A0 /* SequenceEvent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SequenceEvent.swift; sourceTree = "<group>"; };
+		4CAA000000000000000000A1 /* GeneratorParameters.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeneratorParameters.swift; sourceTree = "<group>"; };
+		4CAA000000000000000000A2 /* MelodicPattern.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MelodicPattern.swift; sourceTree = "<group>"; };
+		4CAA000000000000000000B0 /* GeneratorProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeneratorProtocol.swift; sourceTree = "<group>"; };
+		4CAA000000000000000000B1 /* ProbabilityEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProbabilityEngine.swift; sourceTree = "<group>"; };
+		4CAA000000000000000000B2 /* RhythmGenerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RhythmGenerator.swift; sourceTree = "<group>"; };
+		4CAA000000000000000000B3 /* MelodyGenerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MelodyGenerator.swift; sourceTree = "<group>"; };
+		4CAA000000000000000000B4 /* SeedManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SeedManager.swift; sourceTree = "<group>"; };
+		4CAA000000000000000000D0 /* ProbabilityEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProbabilityEngineTests.swift; sourceTree = "<group>"; };
+		4CAA000000000000000000D1 /* MelodyGeneratorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MelodyGeneratorTests.swift; sourceTree = "<group>"; };
+		4CAA000000000000000000D2 /* RhythmGeneratorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RhythmGeneratorTests.swift; sourceTree = "<group>"; };
+		4CAA000000000000000000D3 /* SeedManagerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SeedManagerTests.swift; sourceTree = "<group>"; };
+		4CAA000000000000000000F0 /* Oscillator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Oscillator.swift; sourceTree = "<group>"; };
+		4CAA000000000000000000F1 /* EnvelopeGenerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EnvelopeGenerator.swift; sourceTree = "<group>"; };
+		4CAA000000000000000000F4 /* AudioEngineProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioEngineProtocol.swift; sourceTree = "<group>"; };
+		4CAA000000000000000000F5 /* SequencerProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SequencerProtocol.swift; sourceTree = "<group>"; };
+		4CAA000000000000000000F6 /* Synthesizer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Synthesizer.swift; sourceTree = "<group>"; };
+		4CAA000000000000000000F7 /* AudioEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioEngine.swift; sourceTree = "<group>"; };
+		4CAA000000000000000000F8 /* Sequencer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sequencer.swift; sourceTree = "<group>"; };
+		4CAA000000000000000000T1 /* OscillatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OscillatorTests.swift; sourceTree = "<group>"; };
+		4CAA000000000000000000T2 /* EnvelopeGeneratorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EnvelopeGeneratorTests.swift; sourceTree = "<group>"; };
+		4CAA000000000000000000M0 /* MIDIExporter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MIDIExporter.swift; sourceTree = "<group>"; };
+		4CAA000000000000000000M2 /* MIDIExporterTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MIDIExporterTests.swift; sourceTree = "<group>"; };
+		4CAA000000000000000000P0 /* StoreManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoreManager.swift; sourceTree = "<group>"; };
+		4CAA000000000000000000P1 /* PaywallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaywallView.swift; sourceTree = "<group>"; };
+		4CAA000000000000000000P2 /* PianoRollCanvasView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PianoRollCanvasView.swift; sourceTree = "<group>"; };
+		4CAA000000000000000000P3 /* SequencerViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SequencerViewModel.swift; sourceTree = "<group>"; };
+		4CAA000000000000000000P4 /* TransportBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransportBarView.swift; sourceTree = "<group>"; };
+		4CAA000000000000000000P5 /* ControlPanelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ControlPanelView.swift; sourceTree = "<group>"; };
+		4CAA000000000000000000P6 /* KnobView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KnobView.swift; sourceTree = "<group>"; };
+		4CAA000000000000000000P7 /* ParameterSliderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParameterSliderView.swift; sourceTree = "<group>"; };
+		4CAA000000000000000000P8 /* ScaleSelectorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScaleSelectorView.swift; sourceTree = "<group>"; };
+		4CAA000000000000000000P9 /* ParameterFormatter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParameterFormatter.swift; sourceTree = "<group>"; };
+		4CAA000000000000000000PA /* Preset.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Preset.swift; sourceTree = "<group>"; };
+		4CAA000000000000000000PB /* PresetViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PresetViewModel.swift; sourceTree = "<group>"; };
+		4CAA000000000000000000PC /* SequencerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SequencerView.swift; sourceTree = "<group>"; };
+		4CAA000000000000000000PD /* WaveformView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WaveformView.swift; sourceTree = "<group>"; };
+		4CAA000000000000000000PE /* PresetListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PresetListView.swift; sourceTree = "<group>"; };
+		4CAA000000000000000000PF /* StoreManagerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoreManagerTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		4CAA00000000000000000009 /* Frameworks (Main) */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4CAA0000000000000000000C /* Frameworks (Tests) */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		4CAA00000000000000000002 = {
+			isa = PBXGroup;
+			children = (
+				4CAA00000000000000000024 /* MelodiqueGen */,
+				4CAA00000000000000000045 /* MelodiqueGenTests */,
+				4CAA0000000000000000001C /* MelodiqueGen.storekit */,
+				4CAA00000000000000000003 /* Products */,
+				4CAA00000000000000000047 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		4CAA00000000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				4CAA00000000000000000004 /* MelodiqueGen.app */,
+				4CAA00000000000000000005 /* MelodiqueGenTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		4CAA00000000000000000047 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		4CAA00000000000000000024 /* MelodiqueGen */ = {
+			isa = PBXGroup;
+			children = (
+				4CAA00000000000000000025 /* App */,
+				4CAA00000000000000000026 /* Core */,
+				4CAA00000000000000000032 /* Features */,
+				4CAA0000000000000000003F /* Shared */,
+				4CAA00000000000000000019 /* Assets.xcassets */,
+				4CAA00000000000000000046 /* Preview Content */,
+			);
+			path = MelodiqueGen;
+			sourceTree = "<group>";
+		};
+		4CAA00000000000000000025 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				4CAA00000000000000000017 /* MelodiqueGenApp.swift */,
+				4CAA00000000000000000018 /* ContentView.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		4CAA00000000000000000046 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				4CAA0000000000000000001A /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		4CAA00000000000000000026 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				4CAA00000000000000000027 /* MusicTheory */,
+				4CAA0000000000000000002A /* Generator */,
+				4CAA0000000000000000002E /* Audio */,
+				4CAA00000000000000000030 /* MIDI */,
+				4CAA00000000000000000031 /* Store */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		4CAA00000000000000000027 /* MusicTheory */ = {
+			isa = PBXGroup;
+			children = (
+				4CAA00000000000000000028 /* Models */,
+				4CAA00000000000000000029 /* Services */,
+			);
+			path = MusicTheory;
+			sourceTree = "<group>";
+		};
+		4CAA00000000000000000028 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				4CAA00000000000000000071 /* Interval.swift */,
+				4CAA00000000000000000070 /* Note.swift */,
+				4CAA00000000000000000073 /* Scale.swift */,
+				4CAA00000000000000000072 /* ScaleType.swift */,
+				4CAA00000000000000000074 /* TimeSignature.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		4CAA00000000000000000029 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				4CAA00000000000000000091 /* NoteMapper.swift */,
+				4CAA00000000000000000090 /* ScaleProvider.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		4CAA0000000000000000002A /* Generator */ = {
+			isa = PBXGroup;
+			children = (
+				4CAA0000000000000000002B /* Models */,
+				4CAA0000000000000000002C /* Services */,
+				4CAA0000000000000000002D /* Protocols */,
+			);
+			path = Generator;
+			sourceTree = "<group>";
+		};
+		4CAA0000000000000000002B /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				4CAA000000000000000000A1 /* GeneratorParameters.swift */,
+				4CAA000000000000000000A2 /* MelodicPattern.swift */,
+				4CAA000000000000000000A0 /* SequenceEvent.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		4CAA0000000000000000002C /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				4CAA000000000000000000B3 /* MelodyGenerator.swift */,
+				4CAA000000000000000000B1 /* ProbabilityEngine.swift */,
+				4CAA000000000000000000B2 /* RhythmGenerator.swift */,
+				4CAA000000000000000000B4 /* SeedManager.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		4CAA0000000000000000002D /* Protocols */ = {
+			isa = PBXGroup;
+			children = (
+				4CAA000000000000000000B0 /* GeneratorProtocol.swift */,
+			);
+			path = Protocols;
+			sourceTree = "<group>";
+		};
+		4CAA0000000000000000002E /* Audio */ = {
+			isa = PBXGroup;
+			children = (
+				4CAA0000000000000000002F /* Protocols */,
+				4CAA000000000000000000F7 /* AudioEngine.swift */,
+				4CAA000000000000000000F1 /* EnvelopeGenerator.swift */,
+				4CAA000000000000000000F0 /* Oscillator.swift */,
+				4CAA000000000000000000F8 /* Sequencer.swift */,
+				4CAA000000000000000000F6 /* Synthesizer.swift */,
+			);
+			path = Audio;
+			sourceTree = "<group>";
+		};
+		4CAA0000000000000000002F /* Protocols */ = {
+			isa = PBXGroup;
+			children = (
+				4CAA000000000000000000F4 /* AudioEngineProtocol.swift */,
+				4CAA000000000000000000F5 /* SequencerProtocol.swift */,
+			);
+			path = Protocols;
+			sourceTree = "<group>";
+		};
+		4CAA00000000000000000030 /* MIDI */ = {
+			isa = PBXGroup;
+			children = (
+				4CAA000000000000000000M0 /* MIDIExporter.swift */,
+			);
+			path = MIDI;
+			sourceTree = "<group>";
+		};
+		4CAA00000000000000000031 /* Store */ = {
+			isa = PBXGroup;
+			children = (
+				4CAA000000000000000000P1 /* PaywallView.swift */,
+				4CAA000000000000000000P0 /* StoreManager.swift */,
+			);
+			path = Store;
+			sourceTree = "<group>";
+		};
+		4CAA00000000000000000032 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				4CAA00000000000000000033 /* Sequencer */,
+				4CAA00000000000000000036 /* Controls */,
+				4CAA00000000000000000039 /* Presets */,
+				4CAA0000000000000000003D /* Visualizer */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		4CAA00000000000000000033 /* Sequencer */ = {
+			isa = PBXGroup;
+			children = (
+				4CAA00000000000000000034 /* Views */,
+				4CAA00000000000000000035 /* ViewModels */,
+			);
+			path = Sequencer;
+			sourceTree = "<group>";
+		};
+		4CAA00000000000000000034 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				4CAA000000000000000000P2 /* PianoRollCanvasView.swift */,
+				4CAA000000000000000000PC /* SequencerView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		4CAA00000000000000000035 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				4CAA000000000000000000P3 /* SequencerViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		4CAA00000000000000000036 /* Controls */ = {
+			isa = PBXGroup;
+			children = (
+				4CAA00000000000000000037 /* Views */,
+				4CAA00000000000000000038 /* Helpers */,
+			);
+			path = Controls;
+			sourceTree = "<group>";
+		};
+		4CAA00000000000000000037 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				4CAA000000000000000000P5 /* ControlPanelView.swift */,
+				4CAA000000000000000000P6 /* KnobView.swift */,
+				4CAA000000000000000000P7 /* ParameterSliderView.swift */,
+				4CAA000000000000000000P8 /* ScaleSelectorView.swift */,
+				4CAA000000000000000000P4 /* TransportBarView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		4CAA00000000000000000038 /* Helpers */ = {
+			isa = PBXGroup;
+			children = (
+				4CAA000000000000000000P9 /* ParameterFormatter.swift */,
+			);
+			path = Helpers;
+			sourceTree = "<group>";
+		};
+		4CAA00000000000000000039 /* Presets */ = {
+			isa = PBXGroup;
+			children = (
+				4CAA0000000000000000003A /* Views */,
+				4CAA0000000000000000003B /* ViewModels */,
+				4CAA0000000000000000003C /* Models */,
+			);
+			path = Presets;
+			sourceTree = "<group>";
+		};
+		4CAA0000000000000000003A /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				4CAA000000000000000000PE /* PresetListView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		4CAA0000000000000000003B /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				4CAA000000000000000000PB /* PresetViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		4CAA0000000000000000003C /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				4CAA000000000000000000PA /* Preset.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		4CAA0000000000000000003D /* Visualizer */ = {
+			isa = PBXGroup;
+			children = (
+				4CAA0000000000000000003E /* Views */,
+			);
+			path = Visualizer;
+			sourceTree = "<group>";
+		};
+		4CAA0000000000000000003E /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				4CAA000000000000000000PD /* WaveformView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		4CAA0000000000000000003F /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				4CAA00000000000000000040 /* Models */,
+				4CAA00000000000000000041 /* Extensions */,
+				4CAA00000000000000000042 /* Components */,
+				4CAA00000000000000000043 /* Services */,
+				4CAA00000000000000000044 /* Theme */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		4CAA00000000000000000040 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				4CAA00000000000000000056 /* AppError.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		4CAA00000000000000000041 /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				4CAA00000000000000000052 /* Color+Theme.swift */,
+				4CAA00000000000000000053 /* View+Modifiers.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		4CAA00000000000000000042 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				4CAA00000000000000000054 /* GlassCard.swift */,
+				4CAA00000000000000000055 /* NeonGlow.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		4CAA00000000000000000043 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				4CAA00000000000000000057 /* HapticService.swift */,
+				4CAA00000000000000000058 /* PersistenceProvider.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		4CAA00000000000000000044 /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				4CAA00000000000000000050 /* AppTheme.swift */,
+				4CAA00000000000000000051 /* Typography.swift */,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+		4CAA00000000000000000045 /* MelodiqueGenTests */ = {
+			isa = PBXGroup;
+			children = (
+				4CAA00000000000000000080 /* MusicTheoryTests */,
+				4CAA000000000000000000DF /* GeneratorTests */,
+				4CAA000000000000000000T0 /* AudioTests */,
+				4CAA000000000000000000M4 /* MIDITests */,
+				4CAA000000000000000000R0 /* StoreTests */,
+				4CAA0000000000000000001B /* MelodiqueGenTests.swift */,
+			);
+			path = MelodiqueGenTests;
+			sourceTree = "<group>";
+		};
+		4CAA000000000000000000R0 /* StoreTests */ = {
+			isa = PBXGroup;
+			children = (
+				4CAA000000000000000000PF /* StoreManagerTests.swift */,
+			);
+			path = StoreTests;
+			sourceTree = "<group>";
+		};
+		4CAA000000000000000000T0 /* AudioTests */ = {
+			isa = PBXGroup;
+			children = (
+				4CAA000000000000000000T1 /* OscillatorTests.swift */,
+				4CAA000000000000000000T2 /* EnvelopeGeneratorTests.swift */,
+			);
+			path = AudioTests;
+			sourceTree = "<group>";
+		};
+		4CAA00000000000000000080 /* MusicTheoryTests */ = {
+			isa = PBXGroup;
+			children = (
+				4CAA00000000000000000081 /* NoteTests.swift */,
+				4CAA00000000000000000082 /* ScaleTests.swift */,
+				4CAA00000000000000000092 /* ScaleProviderTests.swift */,
+			);
+			path = MusicTheoryTests;
+			sourceTree = "<group>";
+		};
+		4CAA000000000000000000DF /* GeneratorTests */ = {
+			isa = PBXGroup;
+			children = (
+				4CAA000000000000000000D1 /* MelodyGeneratorTests.swift */,
+				4CAA000000000000000000D0 /* ProbabilityEngineTests.swift */,
+				4CAA000000000000000000D2 /* RhythmGeneratorTests.swift */,
+				4CAA000000000000000000D3 /* SeedManagerTests.swift */,
+			);
+			path = GeneratorTests;
+			sourceTree = "<group>";
+		};
+		4CAA000000000000000000M4 /* MIDITests */ = {
+			isa = PBXGroup;
+			children = (
+				4CAA000000000000000000M2 /* MIDIExporterTests.swift */,
+			);
+			path = MIDITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		4CAA00000000000000000006 /* MelodiqueGen */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4CAA0000000000000000000F /* Build configuration list for PBXNativeTarget "MelodiqueGen" */;
+			buildPhases = (
+				4CAA00000000000000000008 /* Sources */,
+				4CAA00000000000000000009 /* Frameworks */,
+				4CAA0000000000000000000A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MelodiqueGen;
+			productName = MelodiqueGen;
+			productReference = 4CAA00000000000000000004 /* MelodiqueGen.app */;
+			productType = "com.apple.product-type.application";
+		};
+		4CAA00000000000000000007 /* MelodiqueGenTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4CAA00000000000000000010 /* Build configuration list for PBXNativeTarget "MelodiqueGenTests" */;
+			buildPhases = (
+				4CAA0000000000000000000B /* Sources */,
+				4CAA0000000000000000000C /* Frameworks */,
+				4CAA0000000000000000000D /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4CAA00000000000000000023 /* PBXTargetDependency */,
+			);
+			name = MelodiqueGenTests;
+			productName = MelodiqueGenTests;
+			productReference = 4CAA00000000000000000005 /* MelodiqueGenTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		4CAA00000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					4CAA00000000000000000006 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					4CAA00000000000000000007 = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = 4CAA00000000000000000006;
+					};
+				};
+			};
+			buildConfigurationList = 4CAA0000000000000000000E /* Build configuration list for PBXProject "MelodiqueGen" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 4CAA00000000000000000002;
+			productRefGroup = 4CAA00000000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				4CAA00000000000000000006 /* MelodiqueGen */,
+				4CAA00000000000000000007 /* MelodiqueGenTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		4CAA0000000000000000000A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4CAA00000000000000000020 /* Preview Assets.xcassets in Resources */,
+				4CAA0000000000000000001F /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4CAA0000000000000000000D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		4CAA00000000000000000008 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4CAA0000000000000000001D /* MelodiqueGenApp.swift in Sources */,
+				4CAA0000000000000000001E /* ContentView.swift in Sources */,
+				4CAA00000000000000000059 /* AppTheme.swift in Sources */,
+				4CAA0000000000000000005A /* Typography.swift in Sources */,
+				4CAA0000000000000000005B /* Color+Theme.swift in Sources */,
+				4CAA0000000000000000005C /* View+Modifiers.swift in Sources */,
+				4CAA0000000000000000005D /* GlassCard.swift in Sources */,
+				4CAA0000000000000000005E /* NeonGlow.swift in Sources */,
+				4CAA0000000000000000005F /* AppError.swift in Sources */,
+				4CAA00000000000000000060 /* HapticService.swift in Sources */,
+				4CAA00000000000000000061 /* PersistenceProvider.swift in Sources */,
+				4CAA000000000000000000F2 /* Oscillator.swift in Sources */,
+				4CAA000000000000000000F3 /* EnvelopeGenerator.swift in Sources */,
+				4CAA00000000000000000075 /* Note.swift in Sources */,
+				4CAA00000000000000000076 /* Interval.swift in Sources */,
+				4CAA00000000000000000077 /* ScaleType.swift in Sources */,
+				4CAA00000000000000000078 /* Scale.swift in Sources */,
+				4CAA00000000000000000079 /* TimeSignature.swift in Sources */,
+				4CAA00000000000000000093 /* ScaleProvider.swift in Sources */,
+				4CAA00000000000000000094 /* NoteMapper.swift in Sources */,
+				4CAA000000000000000000A3 /* SequenceEvent.swift in Sources */,
+				4CAA000000000000000000A4 /* GeneratorParameters.swift in Sources */,
+				4CAA000000000000000000A5 /* MelodicPattern.swift in Sources */,
+				4CAA000000000000000000C0 /* GeneratorProtocol.swift in Sources */,
+				4CAA000000000000000000C1 /* ProbabilityEngine.swift in Sources */,
+				4CAA000000000000000000C2 /* RhythmGenerator.swift in Sources */,
+				4CAA000000000000000000C3 /* MelodyGenerator.swift in Sources */,
+				4CAA000000000000000000C4 /* SeedManager.swift in Sources */,
+				4CAA000000000000000000G4 /* AudioEngineProtocol.swift in Sources */,
+				4CAA000000000000000000G5 /* SequencerProtocol.swift in Sources */,
+				4CAA000000000000000000G6 /* Synthesizer.swift in Sources */,
+				4CAA000000000000000000G7 /* AudioEngine.swift in Sources */,
+				4CAA000000000000000000G8 /* Sequencer.swift in Sources */,
+				4CAA000000000000000000M1 /* MIDIExporter.swift in Sources */,
+				4CAA000000000000000000Q0 /* StoreManager.swift in Sources */,
+				4CAA000000000000000000Q1 /* PaywallView.swift in Sources */,
+				4CAA000000000000000000Q2 /* PianoRollCanvasView.swift in Sources */,
+				4CAA000000000000000000Q3 /* SequencerViewModel.swift in Sources */,
+				4CAA000000000000000000Q4 /* TransportBarView.swift in Sources */,
+				4CAA000000000000000000Q5 /* ControlPanelView.swift in Sources */,
+				4CAA000000000000000000Q6 /* KnobView.swift in Sources */,
+				4CAA000000000000000000Q7 /* ParameterSliderView.swift in Sources */,
+				4CAA000000000000000000Q8 /* ScaleSelectorView.swift in Sources */,
+				4CAA000000000000000000Q9 /* ParameterFormatter.swift in Sources */,
+				4CAA000000000000000000QA /* Preset.swift in Sources */,
+				4CAA000000000000000000QB /* PresetViewModel.swift in Sources */,
+				4CAA000000000000000000QC /* SequencerView.swift in Sources */,
+				4CAA000000000000000000QD /* WaveformView.swift in Sources */,
+				4CAA000000000000000000QE /* PresetListView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4CAA0000000000000000000B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4CAA00000000000000000021 /* MelodiqueGenTests.swift in Sources */,
+				4CAA00000000000000000083 /* NoteTests.swift in Sources */,
+				4CAA00000000000000000084 /* ScaleTests.swift in Sources */,
+				4CAA00000000000000000095 /* ScaleProviderTests.swift in Sources */,
+				4CAA000000000000000000E0 /* ProbabilityEngineTests.swift in Sources */,
+				4CAA000000000000000000E1 /* MelodyGeneratorTests.swift in Sources */,
+				4CAA000000000000000000E2 /* RhythmGeneratorTests.swift in Sources */,
+				4CAA000000000000000000E3 /* SeedManagerTests.swift in Sources */,
+				4CAA000000000000000000T3 /* OscillatorTests.swift in Sources */,
+				4CAA000000000000000000T4 /* EnvelopeGeneratorTests.swift in Sources */,
+				4CAA000000000000000000M3 /* MIDIExporterTests.swift in Sources */,
+				4CAA000000000000000000QF /* StoreManagerTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		4CAA00000000000000000023 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4CAA00000000000000000006 /* MelodiqueGen */;
+			targetProxy = 4CAA00000000000000000022 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		4CAA00000000000000000011 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASCETTOOLS_EXEC = default;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) DEBUG";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		4CAA00000000000000000012 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASCETTOOLS_EXEC = default;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		4CAA00000000000000000013 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "MelodiqueGen/Preview\\ Content";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.melodiquegen.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		4CAA00000000000000000014 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "MelodiqueGen/Preview\\ Content";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.melodiquegen.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		4CAA00000000000000000015 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.melodiquegen.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MelodiqueGen.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MelodiqueGen";
+			};
+			name = Debug;
+		};
+		4CAA00000000000000000016 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.melodiquegen.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MelodiqueGen.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MelodiqueGen";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4CAA0000000000000000000E /* Build configuration list for PBXProject "MelodiqueGen" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4CAA00000000000000000011 /* Debug */,
+				4CAA00000000000000000012 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4CAA0000000000000000000F /* Build configuration list for PBXNativeTarget "MelodiqueGen" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4CAA00000000000000000013 /* Debug */,
+				4CAA00000000000000000014 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4CAA00000000000000000010 /* Build configuration list for PBXNativeTarget "MelodiqueGenTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4CAA00000000000000000015 /* Debug */,
+				4CAA00000000000000000016 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+	};
+	rootObject = 4CAA00000000000000000001 /* Project object */;
+}

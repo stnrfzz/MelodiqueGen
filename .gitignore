@@ -1,0 +1,39 @@
+# Xcode
+#
+# Reference: https://github.com/github/gitignore/blob/main/Swift.gitignore
+
+# Build artifacts
+build/
+DerivedData/
+
+# Personal settings
+xcuserdata/
+
+# Architecture signatures
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+
+# Xcode Patch backups
+*.orig
+*.rej
+
+# Playgrounds
+Member.playground
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# CocoaPods
+# We recommend against committing the Pods directory to git.
+# Pods/
+
+# Carthage
+# We recommend against committing the Carthage/Build directory to git.
+Carthage/Build/
+
+# Accidental/Temporary files
+.DS_Store
+*.swp
+*~
