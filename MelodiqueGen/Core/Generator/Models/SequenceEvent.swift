@@ -3,7 +3,7 @@ import Foundation
 /// Represents a single musical event (note) in a sequence.
 struct SequenceEvent: Identifiable, Sendable, Codable, Hashable {
     let id: UUID
-    let note: Note
+    let midiNote: Int
     
     /// Temporal position in beats (e.g., 0.0, 0.5, 1.0, 1.25).
     let startBeat: Double

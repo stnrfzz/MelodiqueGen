@@ -14,7 +14,7 @@ final class SequencerViewModel {
 
     // MARK: - Dependencies
 
-    private let melodyGenerator: any MelodyGenerating
+    private let grooveGenerator: any GrooveGenerating
     private let audioEngine: any AudioEngineProviding
     private let synthesizer: Synthesizer
     private let sequencer: any SequencerProviding
@@ -24,7 +24,7 @@ final class SequencerViewModel {
     // MARK: - Published State
 
     /// The currently loaded melodic pattern (nil until first generation).
-    var currentPattern: MelodicPattern?
+    var currentPattern: GroovePattern?
 
     /// Generation parameters — bound two-way from the control panel.
     var parameters: GeneratorParameters = .ambient
@@ -73,56 +73,27 @@ final class SequencerViewModel {
         }
     }
 
-    /// ADSR attack time — synced to the synthesizer's envelope.
-    var attack: Double = 0.01 {
-        didSet { updateSynthEnvelope() }
-    }
-
-    /// ADSR decay time — synced to the synthesizer's envelope.
-    var decay: Double = 0.1 {
-        didSet { updateSynthEnvelope() }
-    }
-
-    /// ADSR sustain level — synced to the synthesizer's envelope.
-    var sustain: Double = 0.7 {
-        didSet { updateSynthEnvelope() }
-    }
-
-    /// ADSR release time — synced to the synthesizer's envelope.
-    var release: Double = 0.3 {
-        didSet { updateSynthEnvelope() }
-    }
-
-    /// Oscillator waveform shape — synced to the synthesizer.
-    var selectedWaveform: WaveformType = .sine {
-        didSet { synthesizer.waveformType = selectedWaveform }
-    }
 
     // MARK: - Computed
 
     /// Convenience proxy for the store's Pro-unlock state.
     var isProUnlocked: Bool { storeManager.isProUnlocked }
 
-    /// The MIDI note range to display in the piano roll, derived from
-    /// the current octave range with ±2 semitone padding so edge notes
-    /// are never visually clipped.
     var noteRange: ClosedRange<Int> {
-        let low = (parameters.octaveRange.lowerBound + 1) * 12 + parameters.scale.root.rawValue - 2
-        let high = (parameters.octaveRange.upperBound + 1) * 12 + parameters.scale.root.rawValue + 2
-        return max(low, 0)...min(high, 127)
+        return 36...42
     }
 
     // MARK: - Init
 
     init(
-        melodyGenerator: any MelodyGenerating,
+        grooveGenerator: any GrooveGenerating,
         audioEngine: any AudioEngineProviding,
         synthesizer: Synthesizer,
         sequencer: any SequencerProviding,
         midiExporter: MIDIExporter = MIDIExporter(),
         storeManager: StoreManager
     ) {
-        self.melodyGenerator = melodyGenerator
+        self.grooveGenerator = grooveGenerator
         self.audioEngine = audioEngine
         self.synthesizer = synthesizer
         self.sequencer = sequencer
@@ -170,7 +141,7 @@ final class SequencerViewModel {
     func generate() {
         isGenerating = true
 
-        let pattern = melodyGenerator.generate(with: parameters)
+        let pattern = grooveGenerator.generate(with: parameters)
         currentPattern = pattern
         currentSeed = SeedManager.encodeSeed(pattern.parameters.seed ?? 0)
 
@@ -258,13 +229,5 @@ final class SequencerViewModel {
         )
     }
 
-    /// Pushes the current ADSR values to the synthesizer.
-    private func updateSynthEnvelope() {
-        synthesizer.envelopeParameters = EnvelopeParameters(
-            attack: attack,
-            decay: decay,
-            sustain: sustain,
-            release: release
-        )
-    }
+
 }

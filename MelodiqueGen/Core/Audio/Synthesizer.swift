@@ -33,25 +33,7 @@ final class Synthesizer: @unchecked Sendable {
 
     // MARK: - Public properties
 
-    var waveformType: WaveformType = .sine {
-        didSet {
-            os_unfair_lock_lock(&lock)
-            defer { os_unfair_lock_unlock(&lock) }
-            for i in voices.indices {
-                voices[i].oscillator.waveformType = waveformType
-            }
-        }
-    }
 
-    var envelopeParameters: EnvelopeParameters = EnvelopeParameters() {
-        didSet {
-            os_unfair_lock_lock(&lock)
-            defer { os_unfair_lock_unlock(&lock) }
-            for i in voices.indices {
-                voices[i].envelope.parameters = envelopeParameters
-            }
-        }
-    }
 
     var masterVolume: Double = 0.8
 
@@ -79,9 +61,33 @@ final class Synthesizer: @unchecked Sendable {
         voices[voiceIndex].velocity = velocity
         voices[voiceIndex].noteOnTime = noteOnCounter
 
-        let frequency = 440.0 * pow(2.0, Double(midiNote - 69) / 12.0)
-        voices[voiceIndex].oscillator.frequency = frequency
         voices[voiceIndex].oscillator.amplitude = velocity
+
+        switch midiNote {
+        case 36: // Kick
+            voices[voiceIndex].oscillator.waveformType = .sine
+            voices[voiceIndex].oscillator.frequency = 150.0
+            voices[voiceIndex].oscillator.pitchDecay = 400.0 // Fast drop
+            voices[voiceIndex].envelope.parameters = .kick
+        case 38: // Snare
+            voices[voiceIndex].oscillator.waveformType = .noise
+            voices[voiceIndex].oscillator.frequency = 1000.0
+            voices[voiceIndex].oscillator.pitchDecay = 0.0
+            voices[voiceIndex].envelope.parameters = .snare
+        case 42: // Closed Hi-hat
+            voices[voiceIndex].oscillator.waveformType = .noise
+            voices[voiceIndex].oscillator.frequency = 8000.0
+            voices[voiceIndex].oscillator.pitchDecay = 0.0
+            voices[voiceIndex].envelope.parameters = .hihat
+        default:
+            // Fallback for other notes
+            let frequency = 440.0 * pow(2.0, Double(midiNote - 69) / 12.0)
+            voices[voiceIndex].oscillator.waveformType = .sine
+            voices[voiceIndex].oscillator.frequency = frequency
+            voices[voiceIndex].oscillator.pitchDecay = 0.0
+            voices[voiceIndex].envelope.parameters = EnvelopeParameters()
+        }
+
         voices[voiceIndex].oscillator.reset()
         voices[voiceIndex].envelope.noteOn()
     }

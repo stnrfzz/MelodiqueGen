@@ -21,23 +21,16 @@
 		4CAA0000000000000000005F /* AppError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA00000000000000000056 /* AppError.swift */; };
 		4CAA00000000000000000060 /* HapticService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA00000000000000000057 /* HapticService.swift */; };
 		4CAA00000000000000000061 /* PersistenceProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA00000000000000000058 /* PersistenceProvider.swift */; };
-		4CAA00000000000000000075 /* Note.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA00000000000000000070 /* Note.swift */; };
-		4CAA00000000000000000076 /* Interval.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA00000000000000000071 /* Interval.swift */; };
-		4CAA00000000000000000077 /* ScaleType.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA00000000000000000072 /* ScaleType.swift */; };
-		4CAA00000000000000000078 /* Scale.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA00000000000000000073 /* Scale.swift */; };
-		4CAA00000000000000000079 /* TimeSignature.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA00000000000000000074 /* TimeSignature.swift */; };
 		4CAA00000000000000000083 /* NoteTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA00000000000000000081 /* NoteTests.swift */; };
 		4CAA00000000000000000084 /* ScaleTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA00000000000000000082 /* ScaleTests.swift */; };
-		4CAA00000000000000000093 /* ScaleProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA00000000000000000090 /* ScaleProvider.swift */; };
-		4CAA00000000000000000094 /* NoteMapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA00000000000000000091 /* NoteMapper.swift */; };
 		4CAA00000000000000000095 /* ScaleProviderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA00000000000000000092 /* ScaleProviderTests.swift */; };
 		4CAA000000000000000000A3 /* SequenceEvent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA000000000000000000A0 /* SequenceEvent.swift */; };
 		4CAA000000000000000000A4 /* GeneratorParameters.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA000000000000000000A1 /* GeneratorParameters.swift */; };
-		4CAA000000000000000000A5 /* MelodicPattern.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA000000000000000000A2 /* MelodicPattern.swift */; };
+		4CAA000000000000000000A5 /* GroovePattern.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA000000000000000000A2 /* GroovePattern.swift */; };
 		4CAA000000000000000000C0 /* GeneratorProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA000000000000000000B0 /* GeneratorProtocol.swift */; };
 		4CAA000000000000000000C1 /* ProbabilityEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA000000000000000000B1 /* ProbabilityEngine.swift */; };
 		4CAA000000000000000000C2 /* RhythmGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA000000000000000000B2 /* RhythmGenerator.swift */; };
-		4CAA000000000000000000C3 /* MelodyGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA000000000000000000B3 /* MelodyGenerator.swift */; };
+		4CAA000000000000000000C3 /* GrooveGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA000000000000000000B3 /* GrooveGenerator.swift */; };
 		4CAA000000000000000000C4 /* SeedManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA000000000000000000B4 /* SeedManager.swift */; };
 		4CAA000000000000000000E0 /* ProbabilityEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA000000000000000000D0 /* ProbabilityEngineTests.swift */; };
 		4CAA000000000000000000E1 /* MelodyGeneratorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA000000000000000000D1 /* MelodyGeneratorTests.swift */; };
@@ -62,7 +55,6 @@
 		4CAA000000000000000000Q5 /* ControlPanelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA000000000000000000P5 /* ControlPanelView.swift */; };
 		4CAA000000000000000000Q6 /* KnobView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA000000000000000000P6 /* KnobView.swift */; };
 		4CAA000000000000000000Q7 /* ParameterSliderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA000000000000000000P7 /* ParameterSliderView.swift */; };
-		4CAA000000000000000000Q8 /* ScaleSelectorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA000000000000000000P8 /* ScaleSelectorView.swift */; };
 		4CAA000000000000000000Q9 /* ParameterFormatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA000000000000000000P9 /* ParameterFormatter.swift */; };
 		4CAA000000000000000000QA /* Preset.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA000000000000000000PA /* Preset.swift */; };
 		4CAA000000000000000000QB /* PresetViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA000000000000000000PB /* PresetViewModel.swift */; };
@@ -100,23 +92,16 @@
 		4CAA00000000000000000056 /* AppError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppError.swift; sourceTree = "<group>"; };
 		4CAA00000000000000000057 /* HapticService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HapticService.swift; sourceTree = "<group>"; };
 		4CAA00000000000000000058 /* PersistenceProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistenceProvider.swift; sourceTree = "<group>"; };
-		4CAA00000000000000000070 /* Note.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Note.swift; sourceTree = "<group>"; };
-		4CAA00000000000000000071 /* Interval.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Interval.swift; sourceTree = "<group>"; };
-		4CAA00000000000000000072 /* ScaleType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScaleType.swift; sourceTree = "<group>"; };
-		4CAA00000000000000000073 /* Scale.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Scale.swift; sourceTree = "<group>"; };
-		4CAA00000000000000000074 /* TimeSignature.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimeSignature.swift; sourceTree = "<group>"; };
 		4CAA00000000000000000081 /* NoteTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NoteTests.swift; sourceTree = "<group>"; };
 		4CAA00000000000000000082 /* ScaleTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScaleTests.swift; sourceTree = "<group>"; };
-		4CAA00000000000000000090 /* ScaleProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScaleProvider.swift; sourceTree = "<group>"; };
-		4CAA00000000000000000091 /* NoteMapper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NoteMapper.swift; sourceTree = "<group>"; };
 		4CAA00000000000000000092 /* ScaleProviderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScaleProviderTests.swift; sourceTree = "<group>"; };
 		4CAA000000000000000000A0 /* SequenceEvent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SequenceEvent.swift; sourceTree = "<group>"; };
 		4CAA000000000000000000A1 /* GeneratorParameters.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeneratorParameters.swift; sourceTree = "<group>"; };
-		4CAA000000000000000000A2 /* MelodicPattern.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MelodicPattern.swift; sourceTree = "<group>"; };
+		4CAA000000000000000000A2 /* GroovePattern.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GroovePattern.swift; sourceTree = "<group>"; };
 		4CAA000000000000000000B0 /* GeneratorProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeneratorProtocol.swift; sourceTree = "<group>"; };
 		4CAA000000000000000000B1 /* ProbabilityEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProbabilityEngine.swift; sourceTree = "<group>"; };
 		4CAA000000000000000000B2 /* RhythmGenerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RhythmGenerator.swift; sourceTree = "<group>"; };
-		4CAA000000000000000000B3 /* MelodyGenerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MelodyGenerator.swift; sourceTree = "<group>"; };
+		4CAA000000000000000000B3 /* GrooveGenerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GrooveGenerator.swift; sourceTree = "<group>"; };
 		4CAA000000000000000000B4 /* SeedManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SeedManager.swift; sourceTree = "<group>"; };
 		4CAA000000000000000000D0 /* ProbabilityEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProbabilityEngineTests.swift; sourceTree = "<group>"; };
 		4CAA000000000000000000D1 /* MelodyGeneratorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MelodyGeneratorTests.swift; sourceTree = "<group>"; };
@@ -141,7 +126,6 @@
 		4CAA000000000000000000P5 /* ControlPanelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ControlPanelView.swift; sourceTree = "<group>"; };
 		4CAA000000000000000000P6 /* KnobView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KnobView.swift; sourceTree = "<group>"; };
 		4CAA000000000000000000P7 /* ParameterSliderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParameterSliderView.swift; sourceTree = "<group>"; };
-		4CAA000000000000000000P8 /* ScaleSelectorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScaleSelectorView.swift; sourceTree = "<group>"; };
 		4CAA000000000000000000P9 /* ParameterFormatter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParameterFormatter.swift; sourceTree = "<group>"; };
 		4CAA000000000000000000PA /* Preset.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Preset.swift; sourceTree = "<group>"; };
 		4CAA000000000000000000PB /* PresetViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PresetViewModel.swift; sourceTree = "<group>"; };
@@ -250,11 +234,6 @@
 		4CAA00000000000000000028 /* Models */ = {
 			isa = PBXGroup;
 			children = (
-				4CAA00000000000000000071 /* Interval.swift */,
-				4CAA00000000000000000070 /* Note.swift */,
-				4CAA00000000000000000073 /* Scale.swift */,
-				4CAA00000000000000000072 /* ScaleType.swift */,
-				4CAA00000000000000000074 /* TimeSignature.swift */,
 			);
 			path = Models;
 			sourceTree = "<group>";
@@ -262,8 +241,6 @@
 		4CAA00000000000000000029 /* Services */ = {
 			isa = PBXGroup;
 			children = (
-				4CAA00000000000000000091 /* NoteMapper.swift */,
-				4CAA00000000000000000090 /* ScaleProvider.swift */,
 			);
 			path = Services;
 			sourceTree = "<group>";
@@ -282,7 +259,7 @@
 			isa = PBXGroup;
 			children = (
 				4CAA000000000000000000A1 /* GeneratorParameters.swift */,
-				4CAA000000000000000000A2 /* MelodicPattern.swift */,
+				4CAA000000000000000000A2 /* GroovePattern.swift */,
 				4CAA000000000000000000A0 /* SequenceEvent.swift */,
 			);
 			path = Models;
@@ -291,7 +268,7 @@
 		4CAA0000000000000000002C /* Services */ = {
 			isa = PBXGroup;
 			children = (
-				4CAA000000000000000000B3 /* MelodyGenerator.swift */,
+				4CAA000000000000000000B3 /* GrooveGenerator.swift */,
 				4CAA000000000000000000B1 /* ProbabilityEngine.swift */,
 				4CAA000000000000000000B2 /* RhythmGenerator.swift */,
 				4CAA000000000000000000B4 /* SeedManager.swift */,
@@ -398,7 +375,6 @@
 				4CAA000000000000000000P5 /* ControlPanelView.swift */,
 				4CAA000000000000000000P6 /* KnobView.swift */,
 				4CAA000000000000000000P7 /* ParameterSliderView.swift */,
-				4CAA000000000000000000P8 /* ScaleSelectorView.swift */,
 				4CAA000000000000000000P4 /* TransportBarView.swift */,
 			);
 			path = Views;
@@ -690,20 +666,13 @@
 				4CAA00000000000000000061 /* PersistenceProvider.swift in Sources */,
 				4CAA000000000000000000F2 /* Oscillator.swift in Sources */,
 				4CAA000000000000000000F3 /* EnvelopeGenerator.swift in Sources */,
-				4CAA00000000000000000075 /* Note.swift in Sources */,
-				4CAA00000000000000000076 /* Interval.swift in Sources */,
-				4CAA00000000000000000077 /* ScaleType.swift in Sources */,
-				4CAA00000000000000000078 /* Scale.swift in Sources */,
-				4CAA00000000000000000079 /* TimeSignature.swift in Sources */,
-				4CAA00000000000000000093 /* ScaleProvider.swift in Sources */,
-				4CAA00000000000000000094 /* NoteMapper.swift in Sources */,
 				4CAA000000000000000000A3 /* SequenceEvent.swift in Sources */,
 				4CAA000000000000000000A4 /* GeneratorParameters.swift in Sources */,
-				4CAA000000000000000000A5 /* MelodicPattern.swift in Sources */,
+				4CAA000000000000000000A5 /* GroovePattern.swift in Sources */,
 				4CAA000000000000000000C0 /* GeneratorProtocol.swift in Sources */,
 				4CAA000000000000000000C1 /* ProbabilityEngine.swift in Sources */,
 				4CAA000000000000000000C2 /* RhythmGenerator.swift in Sources */,
-				4CAA000000000000000000C3 /* MelodyGenerator.swift in Sources */,
+				4CAA000000000000000000C3 /* GrooveGenerator.swift in Sources */,
 				4CAA000000000000000000C4 /* SeedManager.swift in Sources */,
 				4CAA000000000000000000G4 /* AudioEngineProtocol.swift in Sources */,
 				4CAA000000000000000000G5 /* SequencerProtocol.swift in Sources */,
@@ -719,7 +688,6 @@
 				4CAA000000000000000000Q5 /* ControlPanelView.swift in Sources */,
 				4CAA000000000000000000Q6 /* KnobView.swift in Sources */,
 				4CAA000000000000000000Q7 /* ParameterSliderView.swift in Sources */,
-				4CAA000000000000000000Q8 /* ScaleSelectorView.swift in Sources */,
 				4CAA000000000000000000Q9 /* ParameterFormatter.swift in Sources */,
 				4CAA000000000000000000QA /* Preset.swift in Sources */,
 				4CAA000000000000000000QB /* PresetViewModel.swift in Sources */,

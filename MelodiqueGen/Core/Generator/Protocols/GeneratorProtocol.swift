@@ -1,5 +1,6 @@
-/// Abstracts melody generation for dependency injection and testability.
-protocol MelodyGenerating: Sendable {
-    func generate(with parameters: GeneratorParameters) -> MelodicPattern
-    func regenerate(pattern: MelodicPattern) -> MelodicPattern
+import Foundation
+
+protocol GrooveGenerating {
+    func generate(with parameters: GeneratorParameters) -> GroovePattern
+    func regenerate(pattern: GroovePattern) -> GroovePattern
 }

@@ -23,10 +23,9 @@ public struct EnvelopeParameters: Sendable, Codable, Hashable {
         self.release = release
     }
 
-    public static let pluck = EnvelopeParameters(attack: 0.005, decay: 0.2, sustain: 0.3, release: 0.15)
-    public static let pad = EnvelopeParameters(attack: 0.4, decay: 0.3, sustain: 0.8, release: 0.5)
-    public static let staccato = EnvelopeParameters(attack: 0.005, decay: 0.05, sustain: 0.0, release: 0.05)
-    public static let bell = EnvelopeParameters(attack: 0.001, decay: 0.5, sustain: 0.0, release: 0.8)
+    public static let kick = EnvelopeParameters(attack: 0.001, decay: 0.2, sustain: 0.0, release: 0.1)
+    public static let snare = EnvelopeParameters(attack: 0.001, decay: 0.15, sustain: 0.0, release: 0.1)
+    public static let hihat = EnvelopeParameters(attack: 0.001, decay: 0.05, sustain: 0.0, release: 0.05)
 }
 
 // MARK: - EnvelopeStage

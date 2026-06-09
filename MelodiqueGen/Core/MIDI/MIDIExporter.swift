@@ -27,7 +27,7 @@ struct MIDIExporter: Sendable {
     ///   - pattern: The melodic pattern to export.
     ///   - url: Destination file URL.
     /// - Throws: `AppError.midiExportFailure` if data generation or file writing fails.
-    func export(pattern: MelodicPattern, to url: URL) throws {
+    func export(pattern: GroovePattern, to url: URL) throws {
         let data: Data
         do {
             data = try generateData(pattern: pattern)
@@ -46,7 +46,7 @@ struct MIDIExporter: Sendable {
     /// - Parameter pattern: The melodic pattern to encode.
     /// - Returns: Complete SMF data ready to write to disk.
     /// - Throws: If the pattern contains invalid data.
-    func generateData(pattern: MelodicPattern) throws -> Data {
+    func generateData(pattern: GroovePattern) throws -> Data {
         var bytes: [UInt8] = []
 
         // ── Header chunk (MThd) ─────────────────────────────────────
@@ -77,7 +77,7 @@ struct MIDIExporter: Sendable {
 
     /// Builds the raw byte content of the single track, including
     /// tempo meta event, note on/off pairs, and end-of-track marker.
-    private func generateTrackData(pattern: MelodicPattern) -> [UInt8] {
+    private func generateTrackData(pattern: GroovePattern) -> [UInt8] {
         var trackBytes: [UInt8] = []
 
         // ── Tempo meta event (delta = 0) ────────────────────────────
@@ -116,7 +116,7 @@ struct MIDIExporter: Sendable {
         var midiEvents: [MIDIEvent] = []
 
         for event in pattern.events {
-            let noteNumber = UInt8(clamping: event.note.midiNoteNumber)
+            let noteNumber = UInt8(clamping: event.midiNote)
             let velocityByte = Self.velocityToByte(event.velocity)
 
             let onTick = UInt32(event.startBeat * ticksPerBeatDouble)
@@ -125,14 +125,14 @@ struct MIDIExporter: Sendable {
             midiEvents.append(MIDIEvent(
                 absoluteTick: onTick,
                 priority: 1,
-                statusByte: 0x90,  // Note On, channel 0
+                statusByte: 0x99,  // Note On, channel 9 (MIDI Channel 10)
                 midiNote: noteNumber,
                 velocityByte: velocityByte
             ))
             midiEvents.append(MIDIEvent(
                 absoluteTick: offTick,
                 priority: 0,
-                statusByte: 0x80,  // Note Off, channel 0
+                statusByte: 0x89,  // Note Off, channel 9 (MIDI Channel 10)
                 midiNote: noteNumber,
                 velocityByte: 0x40  // Standard release velocity
             ))

@@ -15,7 +15,7 @@ final class Sequencer: SequencerProviding, @unchecked Sendable {
 
     // MARK: - State
 
-    private var pattern: MelodicPattern?
+    private var pattern: GroovePattern?
     private var timerSource: DispatchSourceTimer?
     private var startTime: Double = 0
     private var playedEventIndices: Set<Int> = []
@@ -40,7 +40,7 @@ final class Sequencer: SequencerProviding, @unchecked Sendable {
 
     // MARK: - SequencerProviding
 
-    func setPattern(_ pattern: MelodicPattern) {
+    func setPattern(_ pattern: GroovePattern) {
         self.pattern = pattern.sorted()
         bpm = pattern.parameters.bpm
     }
@@ -88,7 +88,7 @@ final class Sequencer: SequencerProviding, @unchecked Sendable {
                 guard !self.playedEventIndices.contains(index) else { continue }
                 if event.startBeat <= currentBeat {
                     self.synthesizer.noteOn(
-                        midiNote: event.note.midiNoteNumber,
+                        midiNote: event.midiNote,
                         velocity: event.velocity
                     )
                     self.playedEventIndices.insert(index)
@@ -100,7 +100,7 @@ final class Sequencer: SequencerProviding, @unchecked Sendable {
                 guard self.playedEventIndices.contains(index),
                       !self.releasedEventIndices.contains(index) else { continue }
                 if event.endBeat <= currentBeat {
-                    self.synthesizer.noteOff(midiNote: event.note.midiNoteNumber)
+                    self.synthesizer.noteOff(midiNote: event.midiNote)
                     self.releasedEventIndices.insert(index)
                 }
             }

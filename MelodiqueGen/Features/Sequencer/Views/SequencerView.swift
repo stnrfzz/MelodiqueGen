@@ -77,37 +77,8 @@ struct SequencerView: View {
                 // ── Inline Control Panel (collapsible) ──────────────
                 if showControls {
                     ControlPanelView(
-                        selectedRoot: Binding(
-                            get: { viewModel.parameters.scale.root },
-                            set: { viewModel.parameters.scale = Scale(root: $0, type: viewModel.parameters.scale.type) }
-                        ),
-                        selectedScale: Binding(
-                            get: { viewModel.parameters.scale.type },
-                            set: { viewModel.parameters.scale = Scale(root: viewModel.parameters.scale.root, type: $0) }
-                        ),
                         density: $viewModel.parameters.density,
-                        chaos: $viewModel.parameters.chaos,
-                        octaveRangeMin: Binding(
-                            get: { Double(viewModel.parameters.octaveRange.lowerBound) },
-                            set: {
-                                let lower = Int($0)
-                                let upper = max(lower, viewModel.parameters.octaveRange.upperBound)
-                                viewModel.parameters.octaveRange = lower...upper
-                            }
-                        ),
-                        octaveRangeMax: Binding(
-                            get: { Double(viewModel.parameters.octaveRange.upperBound) },
-                            set: {
-                                let upper = Int($0)
-                                let lower = min(viewModel.parameters.octaveRange.lowerBound, upper)
-                                viewModel.parameters.octaveRange = lower...upper
-                            }
-                        ),
-                        attack: $viewModel.attack,
-                        decay: $viewModel.decay,
-                        sustain: $viewModel.sustain,
-                        release: $viewModel.release,
-                        selectedWaveform: $viewModel.selectedWaveform
+                        chaos: $viewModel.parameters.chaos
                     )
                     .frame(maxHeight: 300)
                     .transition(.move(edge: .bottom).combined(with: .opacity))
@@ -152,7 +123,7 @@ struct SequencerView: View {
 
     private var headerBar: some View {
         HStack {
-            Text("MelodiqueGen")
+            Text("BeatGen")
                 .font(.system(.title3, design: .rounded, weight: .bold))
                 .foregroundStyle(AppTheme.textPrimary)
 
@@ -204,7 +175,7 @@ struct SequencerView: View {
                         .font(.system(size: 48))
                         .foregroundStyle(AppTheme.textSecondary.opacity(0.5))
 
-                    Text("Tap Generate to create a melody")
+                    Text("Tap Generate to create a beat")
                         .font(.callout)
                         .foregroundStyle(AppTheme.textSecondary)
                 }

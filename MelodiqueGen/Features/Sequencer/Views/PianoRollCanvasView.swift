@@ -230,7 +230,7 @@ struct PianoRollCanvasView: View {
         beatWidth: CGFloat
     ) {
         for event in events {
-            let midiNote = event.note.midiNoteNumber
+            let midiNote = event.midiNote
 
             // Skip events outside the visible range.
             guard noteRange.contains(midiNote) else { continue }
@@ -245,7 +245,7 @@ struct PianoRollCanvasView: View {
             let isActive = activeNoteIDs.contains(event.id)
 
             // ── Color ──────────────────────────────────────────────
-            let pitchClass = event.note.name.rawValue
+            let pitchClass = midiNote % 12
             let baseColor = AppTheme.noteColors[pitchClass]
             let opacity = 0.5 + (event.velocity * 0.5)
 
@@ -335,12 +335,12 @@ struct PianoRollCanvasView: View {
 
 #Preview("Piano Roll — Static") {
     let sampleEvents: [SequenceEvent] = [
-        SequenceEvent(id: UUID(), note: Note(name: .C, octave: 4), startBeat: 0, duration: 1, velocity: 0.8),
-        SequenceEvent(id: UUID(), note: Note(name: .E, octave: 4), startBeat: 1, duration: 0.5, velocity: 0.6),
-        SequenceEvent(id: UUID(), note: Note(name: .G, octave: 4), startBeat: 1.5, duration: 0.5, velocity: 0.9),
-        SequenceEvent(id: UUID(), note: Note(name: .A, octave: 4), startBeat: 2, duration: 1, velocity: 0.7),
-        SequenceEvent(id: UUID(), note: Note(name: .D, octave: 5), startBeat: 3, duration: 0.5, velocity: 0.5),
-        SequenceEvent(id: UUID(), note: Note(name: .B, octave: 4), startBeat: 3.5, duration: 0.5, velocity: 1.0),
+        SequenceEvent(id: UUID(), midiNote: 60, startBeat: 0, duration: 1, velocity: 0.8),
+        SequenceEvent(id: UUID(), midiNote: 64, startBeat: 1, duration: 0.5, velocity: 0.6),
+        SequenceEvent(id: UUID(), midiNote: 67, startBeat: 1.5, duration: 0.5, velocity: 0.9),
+        SequenceEvent(id: UUID(), midiNote: 69, startBeat: 2, duration: 1, velocity: 0.7),
+        SequenceEvent(id: UUID(), midiNote: 74, startBeat: 3, duration: 0.5, velocity: 0.5),
+        SequenceEvent(id: UUID(), midiNote: 71, startBeat: 3.5, duration: 0.5, velocity: 1.0),
     ]
 
     PianoRollCanvasView(

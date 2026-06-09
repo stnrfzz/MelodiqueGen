@@ -7,7 +7,7 @@ struct RhythmGenerator: Sendable {
         parameters: GeneratorParameters,
         probabilityEngine: inout ProbabilityEngine
     ) -> [(startBeat: Double, duration: Double)] {
-        let beatsPerMeasure = Double(parameters.timeSignature.beatsPerMeasure)
+        let beatsPerMeasure = Double(parameters.beatsPerMeasure)
         let stepsPerMeasure = Int(beatsPerMeasure / parameters.stepResolution)
 
         var allEvents: [(startBeat: Double, duration: Double)] = []

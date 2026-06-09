@@ -17,8 +17,7 @@ struct ContentView: View {
 
     init() {
         // ── Services ────────────────────────────────────────────────
-        let scaleProvider = ScaleProvider()
-        let melodyGenerator = MelodyGenerator(scaleProvider: scaleProvider)
+        let grooveGenerator = GrooveGenerator()
         let synthesizer = Synthesizer()
         let audioEngine = AudioEngine(synthesizer: synthesizer)
         let sequencer = Sequencer(synthesizer: synthesizer)
@@ -28,7 +27,7 @@ struct ContentView: View {
 
         // ── ViewModels ──────────────────────────────────────────────
         _viewModel = State(initialValue: SequencerViewModel(
-            melodyGenerator: melodyGenerator,
+            grooveGenerator: grooveGenerator,
             audioEngine: audioEngine,
             synthesizer: synthesizer,
             sequencer: sequencer,

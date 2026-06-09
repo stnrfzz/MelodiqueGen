@@ -5,7 +5,7 @@ import Foundation
 protocol SequencerProviding: AnyObject, Sendable {
     func play()
     func stop()
-    func setPattern(_ pattern: MelodicPattern)
+    func setPattern(_ pattern: GroovePattern)
 
     var bpm: Double { get set }
     var isLooping: Bool { get set }

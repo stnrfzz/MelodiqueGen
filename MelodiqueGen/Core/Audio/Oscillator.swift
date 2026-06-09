@@ -14,6 +14,7 @@ public enum WaveformType: String, CaseIterable, Sendable, Codable, Identifiable 
     case triangle
     case sawtooth
     case square
+    case noise
 
     public var id: String { rawValue }
 
@@ -23,6 +24,7 @@ public enum WaveformType: String, CaseIterable, Sendable, Codable, Identifiable 
         case .triangle: return "Triangle"
         case .sawtooth: return "Sawtooth"
         case .square: return "Square"
+        case .noise: return "Noise"
         }
     }
 
@@ -32,6 +34,7 @@ public enum WaveformType: String, CaseIterable, Sendable, Codable, Identifiable 
         case .triangle: return "triangle"
         case .sawtooth: return "waveform"
         case .square: return "square"
+        case .noise: return "waveform.path.ecg.rectangle"
         }
     }
 }
@@ -51,11 +54,22 @@ public final class Oscillator: @unchecked Sendable {
     public var frequency: Double = 440.0
     public var amplitude: Double = 1.0
     public var waveformType: WaveformType = .sine
+    
+    // Pitch envelope for percussive sounds (e.g. kicks)
+    public var pitchDecay: Double = 0.0 // Rate of pitch drop
+    public var currentFrequency: Double = 440.0
 
     private var phase: Double = 0.0
+    private var noiseState: UInt32 = 1
 
     public init(waveformType: WaveformType = .sine) {
         self.waveformType = waveformType
+    }
+    
+    @inline(__always)
+    private func nextNoise() -> Double {
+        noiseState = noiseState &* 1664525 &+ 1013904223
+        return (Double(noiseState) / Double(UInt32.max)) * 2.0 - 1.0
     }
 
     /// Generates the next sample and advances the phase accumulator.
@@ -63,7 +77,12 @@ public final class Oscillator: @unchecked Sendable {
     /// Called 44 100+ times per second per voice — must be allocation-free.
     @inline(__always)
     public func nextSample(sampleRate: Double) -> Float {
-        let phaseIncrement = frequency / sampleRate
+        if pitchDecay > 0.0 {
+            currentFrequency *= (1.0 - (pitchDecay / sampleRate))
+            if currentFrequency < 20.0 { currentFrequency = 20.0 }
+        }
+
+        let phaseIncrement = currentFrequency / sampleRate
         phase += phaseIncrement
 
         if phase >= 1.0 {
@@ -75,6 +94,7 @@ public final class Oscillator: @unchecked Sendable {
         case .triangle: 2.0 * abs(2.0 * phase - 1.0) - 1.0
         case .sawtooth:  2.0 * phase - 1.0
         case .square:   phase < 0.5 ? 1.0 : -1.0
+        case .noise:    nextNoise()
         }
 
         return Float(sample * amplitude)
@@ -82,5 +102,6 @@ public final class Oscillator: @unchecked Sendable {
 
     public func reset() {
         phase = 0.0
+        currentFrequency = frequency
     }
 }
